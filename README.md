@@ -62,3 +62,7 @@ When `poll_address` is set, the following attributes are available on the entity
 
 - Lunatone DALI 4Net device (article no. 22176666)
 - `pyModbusTCP >= 0.3.0` (installed automatically)
+
+---
+
+Built with [Claude Code](https://claude.ai/code)
