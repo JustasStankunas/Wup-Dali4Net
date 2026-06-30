@@ -1,0 +1,8 @@
+{
+  "domain": "wup_dali4net",
+  "name": "Wup - DALI 4Net",
+  "version": "1.0.0",
+  "requirements": ["pyModbusTCP>=0.3.0"],
+  "iot_class": "local_polling",
+  "codeowners": []
+}
